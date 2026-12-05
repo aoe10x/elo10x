@@ -1,0 +1,596 @@
+{
+  "profile_id": 482634,
+  "alias": "squeegee",
+  "rating": 1070,
+  "wins": 73,
+  "losses": 75,
+  "gamesCount": 148,
+  "winRate": 49,
+  "lastPlayedAt": 1796431926,
+  "country": "nz",
+  "merged_ids": [],
+  "ratingHistory": [
+    1000,
+    925,
+    895,
+    848,
+    829,
+    872,
+    850,
+    882,
+    867,
+    894,
+    882,
+    907,
+    895,
+    908,
+    930,
+    971,
+    989,
+    995,
+    1015,
+    982,
+    1004,
+    1008,
+    1025,
+    996,
+    1015,
+    989,
+    1007,
+    981,
+    969,
+    1004,
+    1022,
+    1053,
+    1036,
+    1039,
+    1025,
+    1059,
+    1044,
+    1013,
+    1027,
+    1028,
+    1012,
+    1012,
+    996,
+    966,
+    955,
+    934,
+    956,
+    936,
+    959,
+    934,
+    956,
+    991,
+    1009,
+    1012,
+    999,
+    1032,
+    1050,
+    1048,
+    1029,
+    1028,
+    1045,
+    1080,
+    1061,
+    1060,
+    1074,
+    1101,
+    1081,
+    1077,
+    1089,
+    1117,
+    1129,
+    1122,
+    1102,
+    1100,
+    1085,
+    1110,
+    1125,
+    1093,
+    1104,
+    1095,
+    1106,
+    1105,
+    1119,
+    1113,
+    1095,
+    1093,
+    1076,
+    1106,
+    1086,
+    1083,
+    1065,
+    1063,
+    1078,
+    1043,
+    1027,
+    1058,
+    1073,
+    1069,
+    1085,
+    1070
+  ],
+  "recentMatches": [
+    {
+      "matchId": 521171920,
+      "description": "BAMBOO 10x3x",
+      "mapname": "BAMBOO NOTHING - SCORPYON DE",
+      "timestamp": 1794687658,
+      "outcome": "loss",
+      "preRating": 1093,
+      "postRating": 1076,
+      "eloChange": -17,
+      "civ": "Shu",
+      "teamAvgElo": 1055,
+      "opponentAvgElo": 1074,
+      "teammates": [
+        "LuvDaBiebz",
+        "TiSU",
+        "FueGO"
+      ],
+      "opponents": [
+        "iamatthe.hell",
+        "ISwaZz",
+        "apolizer",
+        "Kalervo Jankko"
+      ]
+    },
+    {
+      "matchId": 521176716,
+      "description": "10x 3x shared tech Bamboo Nothing Random Civ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794688764,
+      "outcome": "win",
+      "preRating": 1076,
+      "postRating": 1090,
+      "eloChange": 14,
+      "civ": "Koreans",
+      "teamAvgElo": 1065,
+      "opponentAvgElo": 1031,
+      "teammates": [
+        "apolizer",
+        "TM AndresgP",
+        "Tortrix"
+      ],
+      "opponents": [
+        "NoAgendaPODCAST",
+        "iamatthe.hell",
+        "omega",
+        "alberto"
+      ]
+    },
+    {
+      "matchId": 521180715,
+      "description": "10x 3x shared tech Bamboo Nothing Random Civ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794689708,
+      "outcome": "win",
+      "preRating": 1090,
+      "postRating": 1106,
+      "eloChange": 16,
+      "civ": "Cumans",
+      "teamAvgElo": 1047,
+      "opponentAvgElo": 1090,
+      "teammates": [
+        "Hamster_AI",
+        "jgww",
+        "Yo Yo"
+      ],
+      "opponents": [
+        "NoAgendaPODCAST",
+        "Scadufax",
+        "vikneT1",
+        "veeeeker"
+      ]
+    },
+    {
+      "matchId": 521188407,
+      "description": "10x 3x shared tech Bamboo Nothing Random Civ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794691602,
+      "outcome": "loss",
+      "preRating": 1106,
+      "postRating": 1086,
+      "eloChange": -20,
+      "civ": "Huns",
+      "teamAvgElo": 1046,
+      "opponentAvgElo": 1011,
+      "teammates": [
+        "vikneT1",
+        "Melody2030",
+        "DURRAI !!!"
+      ],
+      "opponents": [
+        "NoAgendaPODCAST",
+        "oklema",
+        "CountryLunatic",
+        "loco wytboy46"
+      ]
+    },
+    {
+      "matchId": 521193836,
+      "description": "10x 3x shared tech Bamboo Nothing Random Civ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794692919,
+      "outcome": "loss",
+      "preRating": 1086,
+      "postRating": 1067,
+      "eloChange": -19,
+      "civ": "Poles",
+      "teamAvgElo": 1058,
+      "opponentAvgElo": 1025,
+      "teammates": [
+        "liehuo22",
+        "Tin",
+        "ElmoWithoutL"
+      ],
+      "opponents": [
+        "NoAgendaPODCAST",
+        "oklema",
+        "Melody2030",
+        "vikneT1"
+      ]
+    },
+    {
+      "matchId": 521433804,
+      "description": "10x 3x bamboo rand civ - no noob check kick",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794770465,
+      "outcome": "win",
+      "preRating": 1067,
+      "postRating": 1083,
+      "eloChange": 16,
+      "civ": "Vikings",
+      "teamAvgElo": 1043,
+      "opponentAvgElo": 1074,
+      "teammates": [
+        "Emusan",
+        "Wozbo",
+        "Ellie91"
+      ],
+      "opponents": [
+        "iamatthe.hell",
+        "herelin0",
+        "Bryce Coolguy",
+        "SouthPaw_Special"
+      ]
+    },
+    {
+      "matchId": 521454186,
+      "description": "10x 3x shared tech Bamboo Nothing Random Civ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794774874,
+      "outcome": "loss",
+      "preRating": 1083,
+      "postRating": 1065,
+      "eloChange": -18,
+      "civ": "Slavs",
+      "teamAvgElo": 1077,
+      "opponentAvgElo": 1041,
+      "teammates": [
+        "NoAgendaPODCAST",
+        "duckbuildperson",
+        "Tortrix"
+      ],
+      "opponents": [
+        "VforKickAss",
+        "Bryce Coolguy",
+        "HorstSan",
+        "moocatmoo"
+      ]
+    },
+    {
+      "matchId": 521724758,
+      "description": "10x 3x shared tech Bamboo Nothing Random Civ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794876314,
+      "outcome": "loss",
+      "preRating": 1065,
+      "postRating": 1047,
+      "eloChange": -18,
+      "civ": "Malay",
+      "teamAvgElo": 976,
+      "opponentAvgElo": 1029,
+      "teammates": [
+        "Mr. PUTIN my President",
+        "HackerMan22",
+        "UrbanZ"
+      ],
+      "opponents": [
+        "NoAgendaPODCAST",
+        "sniper-123",
+        "Makinaskee",
+        "nooblet3300"
+      ]
+    },
+    {
+      "matchId": 521728356,
+      "description": "10x 3x  Bambo10x 3x Bamboo - No Noob ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794877413,
+      "outcome": "win",
+      "preRating": 1047,
+      "postRating": 1063,
+      "eloChange": 16,
+      "civ": "Wei",
+      "teamAvgElo": 1073,
+      "opponentAvgElo": 1051,
+      "teammates": [
+        "Not a Wizard",
+        "edalmavuz",
+        "kiggless"
+      ],
+      "opponents": [
+        "tonzo",
+        "NothingAtAll11",
+        "HackerMan22",
+        "GuguBot"
+      ]
+    },
+    {
+      "matchId": 521731541,
+      "description": "10x 3x  Bambo10x 3x Bamboo - No Noob ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1794878429,
+      "outcome": "win",
+      "preRating": 1063,
+      "postRating": 1078,
+      "eloChange": 15,
+      "civ": "Byzantines",
+      "teamAvgElo": 1084,
+      "opponentAvgElo": 1044,
+      "teammates": [
+        "edalmavuz",
+        "kiggless",
+        "Honey badger"
+      ],
+      "opponents": [
+        "Not a Wizard",
+        "GuguBot",
+        "kared117",
+        "Raggamuffin'"
+      ]
+    },
+    {
+      "matchId": 521897123,
+      "description": "·o°-=~*10x 3x ShArEd CiVs BaMbOo NoThInG*~=-°o.",
+      "mapname": "BAMBOO NOTHING_Paren_v4",
+      "timestamp": 1794948829,
+      "outcome": "loss",
+      "preRating": 1078,
+      "postRating": 1061,
+      "eloChange": -17,
+      "civ": "Maya",
+      "teamAvgElo": 1063,
+      "opponentAvgElo": 1059,
+      "teammates": [
+        "RadioActiveMan",
+        "Mandriao",
+        "TheCobra"
+      ],
+      "opponents": [
+        "NothingAtAll11",
+        "Hughmungus Chungus",
+        "Filtz",
+        "Boocer"
+      ]
+    },
+    {
+      "matchId": 522123199,
+      "description": "Bamboo lovers 10X 3X",
+      "mapname": "BBAMBOO NOTHING_Paren_v4",
+      "timestamp": 1795041594,
+      "outcome": "loss",
+      "preRating": 1061,
+      "postRating": 1043,
+      "eloChange": -18,
+      "civ": "Japanese",
+      "teamAvgElo": 1014,
+      "opponentAvgElo": 1023,
+      "teammates": [
+        "yimacs_yoyoyo",
+        "Wololoooo",
+        "Bene"
+      ],
+      "opponents": [
+        "Kind Soul",
+        "Jelly",
+        "Genesiy",
+        "OhSheeep"
+      ]
+    },
+    {
+      "matchId": 522135701,
+      "description": "Bamboo lovers 10X 3X",
+      "mapname": "BBAMBOO NOTHING_Paren_v4",
+      "timestamp": 1795046525,
+      "outcome": "loss",
+      "preRating": 1043,
+      "postRating": 1027,
+      "eloChange": -16,
+      "civ": "Wu",
+      "teamAvgElo": 1032,
+      "opponentAvgElo": 1051,
+      "teammates": [
+        "Ern",
+        "Thpartacus",
+        "gabrieldemarmiesse"
+      ],
+      "opponents": [
+        "Kind Soul",
+        "Scipio Africanus",
+        "Wozbo",
+        "beat"
+      ]
+    },
+    {
+      "matchId": 522815199,
+      "description": "Bamboo lovers 10X 3X",
+      "mapname": "BBAMBOO NOTHING_Paren_v4",
+      "timestamp": 1795309840,
+      "outcome": "win",
+      "preRating": 1027,
+      "postRating": 1043,
+      "eloChange": 16,
+      "civ": "Unknown",
+      "teamAvgElo": 1032,
+      "opponentAvgElo": 1020,
+      "teammates": [
+        "Kind Soul",
+        "wizlardo",
+        "Wololoo"
+      ],
+      "opponents": [
+        "RIchard_Uy",
+        "sniper-123",
+        "Sundev",
+        "Buenox"
+      ]
+    },
+    {
+      "matchId": 522985235,
+      "description": "3x 10x bamboo - random civ - no noobs/quitters  ",
+      "mapname": "BAMBOO NOTHING_Paren_v4",
+      "timestamp": 1795370524,
+      "outcome": "win",
+      "preRating": 1043,
+      "postRating": 1058,
+      "eloChange": 15,
+      "civ": "Unknown",
+      "teamAvgElo": 1054,
+      "opponentAvgElo": 1021,
+      "teammates": [
+        "PIEROGI",
+        "LUIS123456E",
+        "Mad08jojo"
+      ],
+      "opponents": [
+        "gemmascho",
+        "omega",
+        "Kingo385",
+        "Angry Meow"
+      ]
+    },
+    {
+      "matchId": 523059601,
+      "description": "·o°-=~*10x 3x ShArEd CiV*~=-°o.",
+      "mapname": "BAMBOO NOTHING_Paren_v4",
+      "timestamp": 1795390005,
+      "outcome": "win",
+      "preRating": 1058,
+      "postRating": 1073,
+      "eloChange": 15,
+      "civ": "Sicilians",
+      "teamAvgElo": 1076,
+      "opponentAvgElo": 1040,
+      "teammates": [
+        "NothingAtAll11",
+        "Delta",
+        "calebw704"
+      ],
+      "opponents": [
+        "Scadufax",
+        "Dylan Dog",
+        "aLEXt",
+        "cerdivan"
+      ]
+    },
+    {
+      "matchId": 524050884,
+      "description": "10x 3x shared tech Bamboo Nothing Random Civ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1795818407,
+      "outcome": "win",
+      "preRating": 1073,
+      "postRating": 1088,
+      "eloChange": 15,
+      "civ": "Malay",
+      "teamAvgElo": 1024,
+      "opponentAvgElo": 1060,
+      "teammates": [
+        "NoAgendaPODCAST",
+        "SickFishh",
+        "Spiz.101"
+      ],
+      "opponents": [
+        "Yeepers",
+        "Chase9968",
+        "brunopt99",
+        "Sir WaffleLot"
+      ]
+    },
+    {
+      "matchId": 524770006,
+      "description": "10x 3x  Bambo10x 3x Bamboo - No Noob ",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1796090409,
+      "outcome": "loss",
+      "preRating": 1088,
+      "postRating": 1069,
+      "eloChange": -19,
+      "civ": "Gurjaras",
+      "teamAvgElo": 1036,
+      "opponentAvgElo": 1032,
+      "teammates": [
+        "Consume Product",
+        "Hughmungus Chungus",
+        "noshoes"
+      ],
+      "opponents": [
+        "Not a Wizard",
+        "Jormungand",
+        "Wololo",
+        "JuanCaPe"
+      ]
+    },
+    {
+      "matchId": 525567698,
+      "description": "10X3X BAMBOO 4.15 - https://rank.10xshared.com/",
+      "mapname": "BAMBOO NOTHING_Paren_v4",
+      "timestamp": 1796429586,
+      "outcome": "win",
+      "preRating": 1069,
+      "postRating": 1085,
+      "eloChange": 16,
+      "civ": "Unknown",
+      "teamAvgElo": 1099,
+      "opponentAvgElo": 1072,
+      "teammates": [
+        "Zokantos",
+        "PITON | Shepy",
+        "ÇARMENDIR BEY"
+      ],
+      "opponents": [
+        "DURRAI !!!",
+        "Stigel",
+        "YB",
+        "Supreme Lord 'Kim Xi Trump'"
+      ]
+    },
+    {
+      "matchId": 525574244,
+      "description": "10x3x Bamboo",
+      "mapname": "BAMBOO NOTHING_Paren_v4_nohills",
+      "timestamp": 1796431926,
+      "outcome": "loss",
+      "preRating": 1085,
+      "postRating": 1070,
+      "eloChange": -15,
+      "civ": "Byzantines",
+      "teamAvgElo": 1061,
+      "opponentAvgElo": 1106,
+      "teammates": [
+        "Delta",
+        "Clean",
+        "ÇARMENDIR BEY"
+      ],
+      "opponents": [
+        "TJ",
+        "OhSheeep",
+        "Sundev",
+        "idefixyeee"
+      ]
+    }
+  ]
+}
