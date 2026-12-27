@@ -1,7 +1,7 @@
 # Civilization Winrate & Balance Report
 
 *Generated on: 2026-12-27*
-*Data source: elo10x matches database (54339 total matches)*
+*Data source: elo10x matches database (54376 total matches)*
 
 ## Table of Contents
 - [All Maps (Combined)](#scope-all-maps-combined)
@@ -14,70 +14,70 @@
 
 ## Scope: All Maps (Combined)
 
-* **Total Matches on map(s)**: 54339
-* **Matches with Civilization Data**: 38894 (71.58%)
+* **Total Matches on map(s)**: 54376
+* **Matches with Civilization Data**: 38931 (71.60%)
 
 | Rank | Civilization | Drafts | Wins | Winrate | Status |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| 1 | **Poles** | 6224 | 3838 | **61.66%** | 🔴 OP |
-| 2 | **Tatars** | 6371 | 3787 | **59.44%** | 🔴 OP |
-| 3 | **Spanish** | 6285 | 3673 | **58.44%** | 🔴 OP |
-| 4 | **Wu** | 2523 | 1472 | **58.34%** | 🔴 OP |
+| 1 | **Poles** | 6227 | 3840 | **61.67%** | 🔴 OP |
+| 2 | **Tatars** | 6376 | 3792 | **59.47%** | 🔴 OP |
+| 3 | **Spanish** | 6291 | 3674 | **58.40%** | 🔴 OP |
+| 4 | **Wu** | 2526 | 1474 | **58.35%** | 🔴 OP |
 | 5 | **Athenians** | 28 | 16 | **57.14%** | 🔴 OP |
-| 6 | **Spartans** | 1573 | 895 | **56.90%** | 🔴 OP |
+| 6 | **Spartans** | 1576 | 897 | **56.92%** | 🔴 OP |
 | 7 | **Civ 61** | 537 | 304 | **56.61%** | 🔴 OP |
-| 8 | **Chinese** | 6223 | 3460 | **55.60%** | 🔴 OP |
-| 9 | **Celts** | 6440 | 3567 | **55.39%** | 🔴 OP |
-| 10 | **Saracens** | 6529 | 3545 | **54.30%** | 🟢 Balanced |
-| 11 | **Vikings** | 6534 | 3508 | **53.69%** | 🟢 Balanced |
-| 12 | **Franks** | 6258 | 3290 | **52.57%** | 🟢 Balanced |
-| 13 | **Lithuanians** | 5188 | 2715 | **52.33%** | 🟢 Balanced |
-| 14 | **Turks** | 7198 | 3762 | **52.26%** | 🟢 Balanced |
-| 15 | **Wei** | 2850 | 1484 | **52.07%** | 🟢 Balanced |
-| 16 | **Bohemians** | 6232 | 3245 | **52.07%** | 🟢 Balanced |
-| 17 | **Malians** | 6235 | 3204 | **51.39%** | 🟢 Balanced |
-| 18 | **Burgundians** | 6136 | 3151 | **51.35%** | 🟢 Balanced |
-| 19 | **Shu** | 2578 | 1319 | **51.16%** | 🟢 Balanced |
-| 20 | **Incas** | 6291 | 3211 | **51.04%** | 🟢 Balanced |
+| 8 | **Chinese** | 6230 | 3464 | **55.60%** | 🔴 OP |
+| 9 | **Celts** | 6445 | 3572 | **55.42%** | 🔴 OP |
+| 10 | **Saracens** | 6536 | 3548 | **54.28%** | 🟢 Balanced |
+| 11 | **Vikings** | 6541 | 3513 | **53.71%** | 🟢 Balanced |
+| 12 | **Franks** | 6265 | 3293 | **52.56%** | 🟢 Balanced |
+| 13 | **Lithuanians** | 5190 | 2717 | **52.35%** | 🟢 Balanced |
+| 14 | **Turks** | 7207 | 3765 | **52.24%** | 🟢 Balanced |
+| 15 | **Bohemians** | 6238 | 3249 | **52.08%** | 🟢 Balanced |
+| 16 | **Wei** | 2853 | 1485 | **52.05%** | 🟢 Balanced |
+| 17 | **Malians** | 6239 | 3206 | **51.39%** | 🟢 Balanced |
+| 18 | **Burgundians** | 6146 | 3158 | **51.38%** | 🟢 Balanced |
+| 19 | **Shu** | 2581 | 1320 | **51.14%** | 🟢 Balanced |
+| 20 | **Incas** | 6293 | 3213 | **51.06%** | 🟢 Balanced |
 | 21 | **Georgians** | 1677 | 853 | **50.86%** | 🟢 Balanced |
-| 22 | **Jurchens** | 2501 | 1265 | **50.58%** | 🟢 Balanced |
-| 23 | **Romans** | 4820 | 2429 | **50.39%** | 🟢 Balanced |
-| 24 | **Maya** | 5822 | 2927 | **50.27%** | 🟢 Balanced |
-| 25 | **Hindustanis** | 6222 | 3110 | **49.98%** | 🟢 Balanced |
-| 26 | **Goths** | 6046 | 3008 | **49.75%** | 🟢 Balanced |
-| 27 | **Byzantines** | 6206 | 3079 | **49.61%** | 🟢 Balanced |
-| 28 | **Bengalis** | 6100 | 3020 | **49.51%** | 🟢 Balanced |
-| 29 | **Cumans** | 6572 | 3231 | **49.16%** | 🟢 Balanced |
-| 30 | **Bulgarians** | 6352 | 3110 | **48.96%** | 🟢 Balanced |
-| 31 | **Armenians** | 4641 | 2267 | **48.85%** | 🟢 Balanced |
-| 32 | **Tupi** | 1621 | 788 | **48.61%** | 🟢 Balanced |
-| 33 | **Gurjaras** | 6191 | 2997 | **48.41%** | 🟢 Balanced |
-| 34 | **Ethiopians** | 6592 | 3190 | **48.39%** | 🟢 Balanced |
-| 35 | **Persians** | 6108 | 2950 | **48.30%** | 🟢 Balanced |
-| 36 | **Civ 62** | 467 | 225 | **48.18%** | 🟢 Balanced |
-| 37 | **Civ 63** | 420 | 199 | **47.38%** | 🟢 Balanced |
+| 22 | **Jurchens** | 2503 | 1265 | **50.54%** | 🟢 Balanced |
+| 23 | **Romans** | 4829 | 2434 | **50.40%** | 🟢 Balanced |
+| 24 | **Maya** | 5823 | 2927 | **50.27%** | 🟢 Balanced |
+| 25 | **Hindustanis** | 6228 | 3110 | **49.94%** | 🟢 Balanced |
+| 26 | **Goths** | 6050 | 3011 | **49.77%** | 🟢 Balanced |
+| 27 | **Byzantines** | 6209 | 3080 | **49.61%** | 🟢 Balanced |
+| 28 | **Bengalis** | 6103 | 3022 | **49.52%** | 🟢 Balanced |
+| 29 | **Cumans** | 6574 | 3231 | **49.15%** | 🟢 Balanced |
+| 30 | **Bulgarians** | 6362 | 3115 | **48.96%** | 🟢 Balanced |
+| 31 | **Armenians** | 4644 | 2269 | **48.86%** | 🟢 Balanced |
+| 32 | **Tupi** | 1625 | 790 | **48.62%** | 🟢 Balanced |
+| 33 | **Gurjaras** | 6194 | 2998 | **48.40%** | 🟢 Balanced |
+| 34 | **Ethiopians** | 6597 | 3192 | **48.39%** | 🟢 Balanced |
+| 35 | **Persians** | 6117 | 2953 | **48.28%** | 🟢 Balanced |
+| 36 | **Civ 62** | 472 | 227 | **48.09%** | 🟢 Balanced |
+| 37 | **Civ 63** | 421 | 199 | **47.27%** | 🟢 Balanced |
 | 38 | **Khitans** | 915 | 432 | **47.21%** | 🟢 Balanced |
-| 39 | **Portuguese** | 6950 | 3267 | **47.01%** | 🟢 Balanced |
-| 40 | **Malay** | 6196 | 2907 | **46.92%** | 🟢 Balanced |
-| 41 | **Civ 60** | 1172 | 538 | **45.90%** | 🟢 Balanced |
-| 42 | **Mongols** | 6047 | 2763 | **45.69%** | 🟢 Balanced |
-| 43 | **Burmese** | 6221 | 2823 | **45.38%** | 🟢 Balanced |
-| 44 | **Aztecs** | 6177 | 2783 | **45.05%** | 🟢 Balanced |
-| 45 | **Berbers** | 6240 | 2775 | **44.47%** | 🔵 Weak |
-| 46 | **Khmer** | 6082 | 2702 | **44.43%** | 🔵 Weak |
-| 47 | **Sicilians** | 5956 | 2644 | **44.39%** | 🔵 Weak |
-| 48 | **Koreans** | 6483 | 2871 | **44.29%** | 🔵 Weak |
-| 49 | **Mapuche** | 1338 | 583 | **43.57%** | 🔵 Weak |
-| 50 | **Teutons** | 6379 | 2761 | **43.28%** | 🔵 Weak |
-| 51 | **Huns** | 6041 | 2606 | **43.14%** | 🔵 Weak |
-| 52 | **Slavs** | 11334 | 4880 | **43.06%** | 🔵 Weak |
-| 53 | **Magyars** | 6303 | 2704 | **42.90%** | 🔵 Weak |
-| 54 | **Italians** | 6308 | 2696 | **42.74%** | 🔵 Weak |
-| 55 | **Vietnamese** | 6830 | 2893 | **42.36%** | 🔵 Weak |
-| 56 | **Dravidians** | 5958 | 2521 | **42.31%** | 🔵 Weak |
+| 39 | **Portuguese** | 6953 | 3268 | **47.00%** | 🟢 Balanced |
+| 40 | **Malay** | 6201 | 2909 | **46.91%** | 🟢 Balanced |
+| 41 | **Civ 60** | 1173 | 538 | **45.87%** | 🟢 Balanced |
+| 42 | **Mongols** | 6054 | 2765 | **45.67%** | 🟢 Balanced |
+| 43 | **Burmese** | 6227 | 2826 | **45.38%** | 🟢 Balanced |
+| 44 | **Aztecs** | 6182 | 2787 | **45.08%** | 🟢 Balanced |
+| 45 | **Berbers** | 6246 | 2779 | **44.49%** | 🔵 Weak |
+| 46 | **Khmer** | 6087 | 2706 | **44.46%** | 🔵 Weak |
+| 47 | **Sicilians** | 5961 | 2647 | **44.41%** | 🔵 Weak |
+| 48 | **Koreans** | 6494 | 2878 | **44.32%** | 🔵 Weak |
+| 49 | **Mapuche** | 1340 | 583 | **43.51%** | 🔵 Weak |
+| 50 | **Teutons** | 6385 | 2763 | **43.27%** | 🔵 Weak |
+| 51 | **Huns** | 6044 | 2607 | **43.13%** | 🔵 Weak |
+| 52 | **Slavs** | 11340 | 4882 | **43.05%** | 🔵 Weak |
+| 53 | **Magyars** | 6309 | 2707 | **42.91%** | 🔵 Weak |
+| 54 | **Italians** | 6311 | 2698 | **42.75%** | 🔵 Weak |
+| 55 | **Dravidians** | 5966 | 2528 | **42.37%** | 🔵 Weak |
+| 56 | **Vietnamese** | 6839 | 2897 | **42.36%** | 🔵 Weak |
 | 57 | **Muisca** | 303 | 128 | **42.24%** | 🔵 Weak |
-| 58 | **Britons** | 6316 | 2641 | **41.81%** | 🔵 Weak |
-| 59 | **Japanese** | 6560 | 2650 | **40.40%** | 🔵 Weak |
+| 58 | **Britons** | 6325 | 2644 | **41.80%** | 🔵 Weak |
+| 59 | **Japanese** | 6565 | 2651 | **40.38%** | 🔵 Weak |
 | 60 | **Thracians** | 18 | 7 | **38.89%** | 🔵 Weak |
 | 61 | **Achaemenids** | 27 | 6 | **22.22%** | 🔵 Weak |
 | 62 | **Puru** | 9 | 1 | **11.11%** | ⚪ Low Sample |
